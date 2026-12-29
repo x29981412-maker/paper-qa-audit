@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.coverage
+.pytest_cache/
+private/
+local/
+output/
+*.zip
+*.sqlite*
+*.log
+*.cbm
+models/
+.idea/
+.vscode/

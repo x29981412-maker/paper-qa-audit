@@ -1,0 +1,5 @@
+id,current,candidate,current_score,candidate_score
+sample-a,740 reports,860 reports,0.25,0.41
+sample-b,12.5 minutes,12.5 percent,0.3,0.40
+sample-c,Oak archive,Oak Archive,0.1,0.8
+sample-d,860 MB,860 reports,0.25,0.67

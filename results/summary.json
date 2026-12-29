@@ -1,0 +1,85 @@
+{
+  "retrieval": [
+    {
+      "k": 1,
+      "before": 75,
+      "after": 80,
+      "gained": 6,
+      "lost": 1
+    },
+    {
+      "k": 5,
+      "before": 85,
+      "after": 85,
+      "gained": 2,
+      "lost": 2
+    }
+  ],
+  "ranker": {
+    "questions": 100,
+    "reader_a": 87,
+    "reader_b": 88,
+    "reader_c": 77,
+    "picked": 90,
+    "mixed_questions": 31,
+    "mixed_picked": 22
+  },
+  "replay": [
+    {
+      "threshold": "-0.50",
+      "changes": 20,
+      "fixed": 0,
+      "broken": 10,
+      "net": -10
+    },
+    {
+      "threshold": "0",
+      "changes": 20,
+      "fixed": 0,
+      "broken": 10,
+      "net": -10
+    },
+    {
+      "threshold": "0.05",
+      "changes": 19,
+      "fixed": 0,
+      "broken": 9,
+      "net": -9
+    },
+    {
+      "threshold": "0.10",
+      "changes": 18,
+      "fixed": 0,
+      "broken": 9,
+      "net": -9
+    },
+    {
+      "threshold": "0.20",
+      "changes": 17,
+      "fixed": 0,
+      "broken": 8,
+      "net": -8
+    },
+    {
+      "threshold": "0.50",
+      "changes": 16,
+      "fixed": 0,
+      "broken": 7,
+      "net": -7
+    },
+    {
+      "threshold": "1.00",
+      "changes": 12,
+      "fixed": 0,
+      "broken": 5,
+      "net": -5
+    },
+    {
+      "threshold": "2.00",
+      "changes": 4,
+      "fixed": 0,
+      "broken": 2,
+      "net": -2
+    }
+  ]
+}
